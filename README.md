@@ -1,12 +1,12 @@
 ~~~~~~~~~~ HEADER ~~~~~~~~~~
 
-Home - About - Services - Portfolio - Contact
+Home - About - Skills - Portfolio - Contact
 
 
 ~~~~~~~~~~ HOME ~~~~~~~~~~
 Hi, Its Me
 Samuel Munialo
-And I'm a Frontend Developer, Graphic Designer, ICT Technician and Social media manager
+And I'm a Frontend Developer,r
 
 A front-end web developer specializing in HTML, CSS, and JavaScript. 
 I build responsive, dynamic websites with a focus on user experience and clean code. 
@@ -32,12 +32,12 @@ Passionate about continuous learning and innovation, I enjoy tackling new challe
 Read More
 
 
-~~~~~~~~~~ Services ~~~~~~~~~~
+~~~~~~~~~~Skills ~~~~~~~~~~
 Web Development
 Graphics Design
 Degital Marketing
 
-Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores doloremque earum corrupti cupiditate consectetur rem veritatis cumque delectus exercitationem maxime?
+L
 
 <i class="ri-code-s-slash-line"></i>
 <i class="ri-brush-fill"></i>
